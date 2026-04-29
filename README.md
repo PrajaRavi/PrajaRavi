@@ -1,7 +1,7 @@
 ## Hi there 👋
 ## I am Ravi Prajapti
 - 🔭 I’m Fresher 
-- 🌱 I’m currently learning Machine Learning
+- 🌱 I’m currently learning DSA
 - 👯 All my projects are availabe on https://raviporto.onrender.com
 - 🤔 I’m looking for Internship in MERN Stack 
 - 💬 Ask me about MERN Stack 
